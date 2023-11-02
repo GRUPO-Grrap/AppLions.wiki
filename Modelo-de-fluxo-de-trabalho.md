@@ -1,4 +1,4 @@
-#Guia do Git Flow 🚀
+# Guia do Git Flow 🚀
 O Git Flow é um modelo de fluxo de trabalho (workflow) para o controle de versão utilizando o Git. Ele fornece uma estrutura organizada para o desenvolvimento de projetos de software.
 
 ##Estrutura de Branches
