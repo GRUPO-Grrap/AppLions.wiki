@@ -1,13 +1,14 @@
-Guia do Git Flow 🚀
+#Guia do Git Flow 🚀
 O Git Flow é um modelo de fluxo de trabalho (workflow) para o controle de versão utilizando o Git. Ele fornece uma estrutura organizada para o desenvolvimento de projetos de software.
 
-Estrutura de Branches
-master: A branch principal que representa a linha de produção estável do projeto. 🌟
-develop: A branch de desenvolvimento contínuo. Funcionalidades são mescladas aqui após testes. 🚧
-feature/*: Branches para o desenvolvimento de novas funcionalidades. Crie a partir de develop. ✨
-release/*: Branches para preparação de novas versões. Crie a partir de develop. 🚀
-hotfix/*: Branches para correção de bugs críticos em produção. Crie a partir de master. 🔥
-Comandos do Git Flow 📝
+##Estrutura de Branches
+- master: A branch principal que representa a linha de produção estável do projeto. 🌟
+- develop: A branch de desenvolvimento contínuo. Funcionalidades são mescladas aqui após testes. 🚧
+- feature/*: Branches para o desenvolvimento de novas funcionalidades. Crie a partir de develop. ✨
+- release/*: Branches para preparação de novas versões. Crie a partir de develop. 🚀
+- hotfix/*: Branches para correção de bugs críticos em produção. Crie a partir de master. 🔥
+
+##Comandos📝
 Inicializar o Git Flow:
 
 git flow init 🏁
