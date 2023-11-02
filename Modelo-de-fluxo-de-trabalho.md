@@ -8,19 +8,19 @@ O Git Flow é um modelo de fluxo de trabalho (workflow) para o controle de vers�
 - **release/***: Branches para preparação de novas versões. Crie a partir de develop. 🚀
 - **hotfix/***: Branches para correção de bugs críticos em produção. Crie a partir de master. 🔥
 
-##Comandos📝
-Inicializar o Git Flow:
+## Comandos📝
+1. **Inicializar o Git Flow:**
+`**git flow init 🏁**`
 
-git flow init 🏁
-Criar uma nova branch de recurso:
+2. **Criar uma nova branch de recurso:**
+`**git flow feature start nome-da-feature 🚀**`
 
-git flow feature start nome-da-feature 🚀
-Concluir uma branch de recurso:
+3. **Concluir uma branch de recurso:**
+`**git merge --no-ff feature/nome-da-feature ✅**`
 
-git merge --no-ff feature/nome-da-feature ✅
-Iniciar uma nova branch de lançamento:
+4. **Iniciar uma nova branch de lançamento:**
+`**git flow release start nome-da-versao 🚀**`
 
-git flow release start nome-da-versao 🚀
 Concluir uma branch de lançamento:
 
 git flow release finish nome-da-versao ✅
