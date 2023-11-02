@@ -21,13 +21,13 @@ O Git Flow é um modelo de fluxo de trabalho (workflow) para o controle de vers�
 4. **Iniciar uma nova branch de lançamento:**
 `**git flow release start nome-da-versao 🚀**`
 
-Concluir uma branch de lançamento:
+5. **Concluir uma branch de lançamento:**
+`**git flow release finish nome-da-versao ✅**`
 
-git flow release finish nome-da-versao ✅
-Iniciar uma nova branch de hotfix:
+6. **Iniciar uma nova branch de hotfix:**
+`**git flow hotfix start nome-do-hotfix 🚀**`
 
-git flow hotfix start nome-do-hotfix 🚀
-Concluir uma branch de hotfix:
+7. **Concluir uma branch de hotfix:**
+`**git flow hotfix finish nome-do-hotfix ✅**`
 
-git flow hotfix finish nome-do-hotfix ✅
-A estrutura do Git Flow ajuda a manter o desenvolvimento organizado e permite a implantação de novas versões com confiança. Certifique-se de seguir as práticas recomendadas ao usar o Git Flow em seus projetos. 👍
+A estrutura do Git Flow ajuda a manter o desenvolvimento organizado e permite a implantação de novas versões com confiança. Certifique-se de seguir as práticas recomendadas.👍
