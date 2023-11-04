@@ -41,6 +41,16 @@ Este repositório adota o padrão de commits "Conventional Commits" para manter 
 
 **- Descrição** (obrigatória): É uma breve descrição do que o commit faz. Deve ser concisa e objetiva.
 
+### Exemplos de Mensagens de Commit
+Aqui estão alguns exemplos de mensagens de commit usando o padrão "Conventional Commits":
+
+`**- feat(auth): adiciona autenticação com OAuth2**`
+`**- fix(botão-login): corrige erro de formatação no botão de login**`
+`**- docs(readme): atualiza informações de instalação**`
+`**- refactor(api): otimiza a função de busca**`
+`**- test(frontend): adiciona testes de unidade para o componente de cabeçalho**`
+`**- chore(build): atualiza versão do pacote**`
+
 
 
 
