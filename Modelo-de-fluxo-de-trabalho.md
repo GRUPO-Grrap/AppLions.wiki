@@ -35,13 +35,7 @@ A estrutura do Git Flow ajuda a manter o desenvolvimento organizado e permite a 
 ## Padrão de Commits 🚀
 Este repositório adota o padrão de commits "Conventional Commits" para manter um histórico de commits organizado e informativo. O padrão de commit segue a seguinte estrutura: `<tipo>(escopo): <descrição>`
 
-**- Tipo** (obrigatório): Representa a natureza do commit. Pode ser algo como: 
-     -- "feat" (💡 feature/nova funcionalidade), 
-     - "fix" (🐞 correção de bug), "docs" (📚 documentação), 
-     - "style" (🎨 formatação, estilo), 
-     - "refactor" (🔧 refatoração de código), 
-     - "test" (✅ adição de testes), 
-     - "chore" (🛠️ tarefas de manutenção).
+**- Tipo** (obrigatório): Representa a natureza do commit. Pode ser algo como:"feat" (💡 feature/nova funcionalidade),"fix" (🐞 correção de bug), "docs" (📚 documentação),"style" (🎨 formatação, estilo),"refactor" (🔧 refatoração de código), "test" (✅ adição de testes),"chore" (🛠️ tarefas de manutenção).
 
 **- Escopo** (opcional): Descreve a parte específica do projeto afetada pelo commit. É útil quando o commit está relacionado a uma determinada funcionalidade, componente ou módulo.
 
