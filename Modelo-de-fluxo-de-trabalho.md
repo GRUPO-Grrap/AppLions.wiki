@@ -32,7 +32,7 @@ O Git Flow é um modelo de fluxo de trabalho (workflow) para o controle de vers�
 
 A estrutura do Git Flow ajuda a manter o desenvolvimento organizado e permite a implantação de novas versões com confiança. Certifique-se de seguir as práticas recomendadas.👍
 
-##Padrão de Commits 🚀
+## Padrão de Commits 🚀
 Este repositório adota o padrão de commits "Conventional Commits" para manter um histórico de commits organizado e informativo. O padrão de commit segue a seguinte estrutura:`<tipo>(escopo opcional): <descrição>`
 
 
