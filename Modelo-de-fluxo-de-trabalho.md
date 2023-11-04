@@ -8,7 +8,7 @@ O Git Flow é um modelo de fluxo de trabalho (workflow) para o controle de vers�
 - **release/***: Branches para preparação de novas versões. Crie a partir de develop. 🚀
 - **hotfix/***: Branches para correção de bugs críticos em produção. Crie a partir de master. 🔥
 
-## Comandos📝
+### Comandos📝
 1. **Inicializar o Git Flow:**
 `**git flow init 🏁**`
 
