@@ -52,7 +52,7 @@ Aqui estão alguns exemplos de mensagens de commit usando o padrão "Conventiona
 - `**chore(build): atualiza versão do pacote**`
 
 
-#Componentes
+# Componentes
 ## Input Component 👩‍💻
 
 O componente `Input` é utilizado para criar uma entrada de texto personalizada com suporte a ícone e opção de ocultar ou exibir a senha.
