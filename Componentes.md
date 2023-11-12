@@ -10,7 +10,7 @@ Para utilizar o componente `Input`, basta importá-lo e adicioná-lo ao seu cód
 import { Input } from 'caminho/para/Input';
 import { Eye } from 'lucide-react-native';
 import React from 'react';
-
+```
 ## Props 🛠️
 
 ### `icon: Icon` 🚀
