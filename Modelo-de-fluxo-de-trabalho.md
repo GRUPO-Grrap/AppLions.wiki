@@ -51,5 +51,3 @@ Aqui estão alguns exemplos de mensagens de commit usando o padrão "Conventiona
 - `**test(frontend): adiciona testes de unidade para o componente de cabeçalho**`
 - `**chore(build): atualiza versão do pacote**`
 
-
-
