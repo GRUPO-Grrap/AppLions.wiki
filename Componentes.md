@@ -2,6 +2,15 @@
 
 O componente `Input` é utilizado para criar uma entrada de texto personalizada com suporte a ícone e opção de ocultar ou exibir a senha.
 
+## Como Usar 🚀
+
+Para utilizar o componente `Input`, basta importá-lo e adicioná-lo ao seu código. Aqui está um exemplo de uso básico:
+
+```jsx
+import { Input } from 'caminho/para/Input';
+import { Eye } from 'lucide-react-native';
+import React from 'react';
+
 ## Props 🛠️
 
 ### `icon: Icon` 🚀
