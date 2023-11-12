@@ -8,13 +8,13 @@ Para utilizar o componente `Input`, basta importá-lo e adicioná-lo ao seu cód
 
 ```jsx
 import { Input } from 'caminho/para/Input';
-import { Eye } from 'lucide-react-native';
+import { Lock} from 'lucide-react-native';
 import React from 'react';
 
 const MeuComponente = () => {
   return (
     <Input
-      icon={Eye}
+      icon={Lock}
       secureTextEntry={true}
       placeholder="Digite sua senha"
       autoCapitalizeOn="none"
