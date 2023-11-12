@@ -84,3 +84,65 @@ const MinhaTela = () => {
 
 export default MinhaTela;
 ```
+# Button Component 🚀
+
+O componente `Button` é utilizado para criar botões interativos com a opção de exibir um ícone, indicador de carregamento e personalização de estilo. Para utilizar este componente, basta declará-lo em seu código.
+
+## Props 🛠️
+
+### `icon: Icon`
+
+Ícone que será exibido à esquerda do texto do botão. Deve ser um componente Lucide React Native.
+
+### `tituloButton: String`
+
+Texto que será exibido no botão.
+
+### `onPress: () => void`
+
+Função a ser executada quando o botão é pressionado.
+
+### `disable?: boolean`
+
+Se verdadeiro, desabilita o botão.
+
+### `isLoading?: boolean`
+
+Se verdadeiro, exibe um indicador de carregamento no lugar do ícone e texto do botão.
+
+### `colorIcon?: string`
+
+Cor do ícone (opcional).
+
+### `bgColorButton: string`
+
+Cor de fundo do botão.
+
+### `widthButton: String | number`
+
+Largura do botão, pode ser uma string ou número.
+
+## Exemplo de Uso 🚀
+
+```jsx
+import { Button } from 'caminho/para/Button';
+import { Heart } from 'lucide-react-native';
+import React from 'react';
+
+const MinhaTela = () => {
+  const handlePress = () => {
+    // Lógica a ser executada ao pressionar o botão
+  };
+
+  return (
+    <Button
+      icon={Heart} // Substitua por um ícone Lucide React Native desejado
+      tituloButton="Clique em Mim"
+      onPress={handlePress}
+      bgColorButton="#3498db"
+      widthButton="80%"
+    />
+  );
+};
+
+export default MinhaTela;
