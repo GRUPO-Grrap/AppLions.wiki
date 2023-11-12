@@ -2,30 +2,6 @@
 
 O componente `Input` é utilizado para criar uma entrada de texto personalizada com suporte a ícone e opção de ocultar ou exibir a senha.
 
-## Como Usar 🚀
-
-Para utilizar o componente `Input`, basta importá-lo e adicioná-lo ao seu código. Aqui está um exemplo de uso básico:
-
-```jsx
-import { Input } from 'caminho/para/Input';
-import { Lock} from 'lucide-react-native';
-import React from 'react';
-
-const MeuComponente = () => {
-  return (
-    <Input
-      icon={Lock}
-      secureTextEntry={true}
-      placeholder="Digite sua senha"
-      autoCapitalizeOn="none"
-      autoCorrectOn={false}
-      keyboardType="default"
-    />
-  );
-};
-
-export default MeuComponente;
-```
 ## Props 🛠️
 
 ### `icon: Icon` 🚀
@@ -73,3 +49,38 @@ const ExampleComponent = () => {
 };
 
 export default ExampleComponent;
+```
+
+
+
+# ToastNotification Component 🍞
+
+O componente `ToastNotification` é utilizado para exibir notificações curtas na tela, indicando sucesso ou erro com ícones visuais. Para utilizar este componente, basta declará-lo em seu código.
+
+## Props 🛠️
+
+### `toastMode: string`
+
+Modo da notificação. Pode ser "success" para notificações de sucesso ou "error" para notificações de erro.
+
+### `legenda: string`
+
+Texto que será exibido na notificação.
+
+## Exemplo de Uso 🚀
+
+```jsx
+import { ToastNotification } from 'caminho/para/ToastNotification';
+import React from 'react';
+
+const MinhaTela = () => {
+  return (
+    <ToastNotification
+      toastMode="success"
+      legenda="Operação concluída com sucesso!"
+    />
+  );
+};
+
+export default MinhaTela;
+```
