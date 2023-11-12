@@ -84,26 +84,24 @@ Se verdadeiro, habilita a correção automática do texto de entrada.
 Define o tipo de teclado a ser exibido. Pode ser "default", "numeric", "email-address", etc.
 
 ### Exemplo de Uso 🚀
+```jsx
+import { Input } from 'caminho/para/Input';
+import { Eye, EyeOff } from 'lucide-react-native';
+import React from 'react';
 
-`jsx`
-`import { Input } from 'caminho/para/Input';`
-`import { Eye, EyeOff } from 'lucide-react-native';`
-`import React from 'react';`
+const ExampleComponent = () => {
+  return (
+    <Input
+      icon={Eye} // Substitua por um ícone Lucide React Native desejado
+      secureTextEntry={true}
+      placeholder="Digite sua senha"
+      autoCapitalizeOn="none"
+      autoCorrectOn={false}
+      keyboardType="default"
+    />
+  );
+};
 
-`const ExampleComponent = () => {`
-  `return (`
-    `<Input`
-      `icon={Eye} // Substitua por um ícone Lucide React Native desejado`
-      `secureTextEntry={true}`
-      `placeholder="Digite sua senha"`
-      `autoCapitalizeOn="none"`
-      `autoCorrectOn={false}`
-      `keyboardType="default"`
-    `/>`
-  `);`
-`};`
-
-`export default ExampleComponent;`
-
+export default ExampleComponent;
 
 
